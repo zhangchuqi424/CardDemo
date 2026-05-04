@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/MyGames/CardDemo/out/build/x64-Debug/cmake_install.cmake",
+		"D:/MyGames/CardDemo/out/build/x64-Debug/engine/external/recast/cmake_install.cmake",
+		"D:/MyGames/CardDemo/out/build/x64-Debug/engine/external/tinyxml2/cmake_install.cmake",
+		"D:/MyGames/CardDemo/out/build/x64-Debug/engine/external/unzip/cmake_install.cmake",
+		"D:/MyGames/CardDemo/out/build/x64-Debug/engine/external/flatbuffers/cmake_install.cmake",
+		"D:/MyGames/CardDemo/out/build/x64-Debug/engine/external/xxhash/cmake_install.cmake",
+		"D:/MyGames/CardDemo/out/build/x64-Debug/engine/cocos/core/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

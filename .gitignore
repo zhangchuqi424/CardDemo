@@ -1,0 +1,23 @@
+# 编译生成的临时文件和目录
+bin/
+obj/
+Debug/
+Release/
+ipch/
+.vs/
+*.suo
+*.sdf
+*.user
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+
+# 忽略庞大的引擎底层源码 (其他人拉取你的代码后，用他们电脑上的引擎即可)
+cocos2d/
+
+# 忽略 Mac 系统的缓存文件
+.DS_Store
+._*
